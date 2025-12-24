@@ -1,0 +1,352 @@
+2025-12-23 23:22:27,654 - INFO - ============================================================
+2025-12-23 23:22:27,654 - INFO - PROTONIC NUTRITION SCRAPER
+2025-12-23 23:22:27,656 - INFO - Started at: 2025-12-23T23:22:27.656115
+2025-12-23 23:22:27,656 - INFO - ============================================================
+2025-12-23 23:22:27,656 - INFO - 
+==================================================
+2025-12-23 23:22:27,656 - INFO - Scraping category: protein_powder
+2025-12-23 23:22:27,657 - INFO - ==================================================
+2025-12-23 23:22:27,657 - INFO -   Fetching page 1: https://protonicnutrition.pk/collections/protein-powder-price-in-pakistan/
+2025-12-23 23:22:30,514 - INFO -   Found 32 products on page 1
+2025-12-23 23:22:30,545 - INFO -   Fetching page 2: https://protonicnutrition.pk/collections/protein-powder-price-in-pakistan/page/2/
+2025-12-23 23:22:32,419 - INFO -   Found 10 products on page 2
+2025-12-23 23:22:32,438 - INFO - Found 42 unique products in protein_powder
+2025-12-23 23:22:32,438 - INFO -   [1/42] Scraping: https://protonicnutrition.pk/products/gold-iso-2kg-by-kevin-levrone-signature-series-in-pakistan/
+2025-12-23 23:22:34,443 - INFO -   [2/42] Scraping: https://protonicnutrition.pk/products/gold-whey-2kg-by-kevin-levrone-signature-series-in-pakistan/
+2025-12-23 23:22:36,373 - INFO -   [3/42] Scraping: https://protonicnutrition.pk/products/carnivor-beef-protein-4-5lbs-by-musclemeds/
+2025-12-23 23:22:38,466 - INFO -   [4/42] Scraping: https://protonicnutrition.pk/products/nitrotech-4lbs-lean-muscle-builder-by-muscletech-in-pakistan/
+2025-12-23 23:22:40,588 - INFO -   [5/42] Scraping: https://protonicnutrition.pk/products/carnivor-shred-2lb-by-musclemeds/
+2025-12-23 23:22:42,699 - INFO -   [6/42] Scraping: https://protonicnutrition.pk/products/carnivor-shred-4-5lb-by-musclemeds-in-pakistan/
+2025-12-23 23:22:44,800 - INFO -   [7/42] Scraping: https://protonicnutrition.pk/products/red-rex-iso-big-4-63lb-by-big-ramy-labs/
+2025-12-23 23:22:47,069 - INFO -   [8/42] Scraping: https://protonicnutrition.pk/products/prostar-5-28lbs-by-ultimate-nutrition-in-pakistan/
+2025-12-23 23:22:49,234 - INFO -   [9/42] Scraping: https://protonicnutrition.pk/products/iso-hd-4-9lbs-by-bpi-sports-in-pakistan/
+2025-12-23 23:22:51,355 - INFO -   [10/42] Scraping: https://protonicnutrition.pk/products/nitrotech-ripped-4lbs-by-muscletech-in-pakistan/
+2025-12-23 23:22:53,477 - INFO -   [11/42] Scraping: https://protonicnutrition.pk/products/gold-standard-100-whey-10lbs-by-optimum-nutrition/
+2025-12-23 23:22:55,628 - INFO -   [12/42] Scraping: https://protonicnutrition.pk/products/gold-standard-100-whey-5lbs-by-optimum-nutrition-in-pakistan/
+2025-12-23 23:22:57,748 - INFO -   [13/42] Scraping: https://protonicnutrition.pk/products/on-whey-protein-2lbs-in-pakistan/
+2025-12-23 23:22:59,878 - INFO -   [14/42] Scraping: https://protonicnutrition.pk/products/mutant-whey-protein-matrix-5lb-by-mutant-nutrition/
+2025-12-23 23:23:01,969 - INFO -   [15/42] Scraping: https://protonicnutrition.pk/products/r1-whey-blend-5lbs-by-rule1-protiens-in-pakistan/
+2025-12-23 23:23:04,077 - INFO -   [16/42] Scraping: https://protonicnutrition.pk/products/pro-jym-2lbs-by-jym-supplement-science/
+2025-12-23 23:23:06,214 - INFO -   [17/42] Scraping: https://protonicnutrition.pk/products/elite-100-whey-protein-powder-5lb-by-dymatize-in-pakistan/
+2025-12-23 23:23:08,322 - INFO -   [18/42] Scraping: https://protonicnutrition.pk/products/gold-iso-4kg-by-kevin-levrone-signature-series/
+2025-12-23 23:23:10,448 - INFO -   [19/42] Scraping: https://protonicnutrition.pk/products/100-percent-anabolic-isolate-whey-5lb-by-proscience/
+2025-12-23 23:23:12,541 - INFO -   [20/42] Scraping: https://protonicnutrition.pk/products/syntha-6-protein-powder-5lbs-by-bsn/
+2025-12-23 23:23:14,652 - INFO -   [21/42] Scraping: https://protonicnutrition.pk/products/big-whey-4-5lb-by-big-ramy-labs/
+2025-12-23 23:23:16,826 - INFO -   [22/42] Scraping: https://protonicnutrition.pk/products/king-whey-xxl-2lb-by-ronnie-coleman-signature/
+2025-12-23 23:23:18,921 - INFO -   [23/42] Scraping: https://protonicnutrition.pk/products/anabolic-iso-whey-4kg-by-kevin-levrone-signature-series/
+2025-12-23 23:23:21,025 - INFO -   [24/42] Scraping: https://protonicnutrition.pk/products/carnivor-beef-protein-2lb-by-musclemeds/
+2025-12-23 23:23:23,192 - INFO -   [25/42] Scraping: https://protonicnutrition.pk/products/anabolic-prime-pro-4kg-by-kevin-levrone-signature-series/
+2025-12-23 23:23:25,309 - INFO -   [26/42] Scraping: https://protonicnutrition.pk/products/isowhey-100-percent-isolate-2lb-by-muscletech/
+2025-12-23 23:23:27,441 - INFO -   [27/42] Scraping: https://protonicnutrition.pk/products/napalm-whey-pro-2kg-by-fitness-authority/
+2025-12-23 23:23:29,545 - INFO -   [28/42] Scraping: https://protonicnutrition.pk/products/anabolic-prime-pro-4-4lb-by-kevin-levrone-signature-series-in-pakistan/
+2025-12-23 23:23:31,652 - INFO -   [29/42] Scraping: https://protonicnutrition.pk/products/iso100-hydrolyzed-whey-protein-1-6lbs-by-dymatize/
+2025-12-23 23:23:33,749 - INFO -   [30/42] Scraping: https://protonicnutrition.pk/products/nitrotech-100-whey-gold-5lb-by-muscletech-in-pakistan/
+2025-12-23 23:23:35,850 - INFO -   [31/42] Scraping: https://protonicnutrition.pk/products/protein-cookie-dough-dessert-1kg-by-applied-nutrition/
+2025-12-23 23:23:38,019 - INFO -   [32/42] Scraping: https://protonicnutrition.pk/products/red-rex-beef-protein-isolate-5lb-by-big-ramy-labs/
+2025-12-23 23:23:40,136 - INFO -   [33/42] Scraping: https://protonicnutrition.pk/products/isotope-100-whey-isolate-5lb-by-redcon1-in-pakistan/
+2025-12-23 23:23:42,249 - INFO -   [34/42] Scraping: https://protonicnutrition.pk/products/nitrotech-whey-gold-2-24lbs-by-muscletech-in-pakistan/
+2025-12-23 23:23:44,375 - INFO -   [35/42] Scraping: https://protonicnutrition.pk/products/isowhey-100-percent-isolate-5lb-by-muscletech/
+2025-12-23 23:23:46,495 - INFO -   [36/42] Scraping: https://protonicnutrition.pk/products/carnivor-beef-protein-8lbs-by-musclemeds/
+2025-12-23 23:23:48,669 - INFO -   [37/42] Scraping: https://protonicnutrition.pk/products/whey-hd-4-1lbs-by-bpi-sports-in-pakistan/
+2025-12-23 23:23:50,794 - INFO -   [38/42] Scraping: https://protonicnutrition.pk/products/iso100-hydrolyzed-whey-protein-3lbs-by-dymatize/
+2025-12-23 23:23:52,934 - INFO -   [39/42] Scraping: https://protonicnutrition.pk/products/isopure-zero-carbs-3lbs-by-natures-best/
+2025-12-23 23:23:55,047 - INFO -   [40/42] Scraping: https://protonicnutrition.pk/products/iso100-hydrolyzed-whey-protein-5lbs-by-dymatize-in-pakistan/
+2025-12-23 23:23:57,234 - INFO -   [41/42] Scraping: https://protonicnutrition.pk/products/napalm-iso-pro-2kg-by-fitness-authority/
+2025-12-23 23:23:59,433 - INFO -   [42/42] Scraping: https://protonicnutrition.pk/products/anabolic-iso-whey-4-4lb-by-kevin-levrone-signature-series-in-pakistan/
+2025-12-23 23:24:01,534 - INFO - Saved data to E:\New folder\Ibrahim\protonic_scraper\data\categories\protein_powder.json
+2025-12-23 23:24:01,535 - INFO - 
+==================================================
+2025-12-23 23:24:01,535 - INFO - Scraping category: weight_gainers
+2025-12-23 23:24:01,535 - INFO - ==================================================
+2025-12-23 23:24:01,535 - INFO -   Fetching page 1: https://protonicnutrition.pk/collections/mass-gainer-in-pakistan/
+2025-12-23 23:24:03,609 - INFO -   Found 21 products on page 1
+2025-12-23 23:24:03,633 - INFO - Found 21 unique products in weight_gainers
+2025-12-23 23:24:03,634 - INFO -   [1/21] Scraping: https://protonicnutrition.pk/products/king-mass-xxl-15lb-by-ronnie-coleman-signature-series/
+2025-12-23 23:24:05,759 - INFO -   [2/21] Scraping: https://protonicnutrition.pk/products/napalm-mass-3kg-by-fitness-authority/
+2025-12-23 23:24:07,881 - INFO -   [3/21] Scraping: https://protonicnutrition.pk/products/red-rex-beef-mass-gainer-10-7lb-by-big-ramy-labs/
+2025-12-23 23:24:10,137 - INFO -   [4/21] Scraping: https://protonicnutrition.pk/products/masstech-extreme-2000-12lb-by-muscletech-in-pakistan/
+2025-12-23 23:24:12,479 - INFO -   [5/21] Scraping: https://protonicnutrition.pk/products/gold-super-mass-7kg-by-kevin-levrone-signature-series-in-pakistan/
+2025-12-23 23:24:14,626 - INFO -   [6/21] Scraping: https://protonicnutrition.pk/products/atomic-mass-gainer-7kg-by-nuclear-nutrition/
+2025-12-23 23:24:16,761 - INFO -   [7/21] Scraping: https://protonicnutrition.pk/products/critical-mass-gainer-6kg-by-applied-nutrition/
+2025-12-23 23:24:18,898 - INFO -   [8/21] Scraping: https://protonicnutrition.pk/products/anabolic-mass-gainer-7kg-by-kevin-levrone-in-pakistan/
+2025-12-23 23:24:21,034 - INFO -   [9/21] Scraping: https://protonicnutrition.pk/products/ripped-mass-3kg-by-skull-labs-in-pakistan/
+2025-12-23 23:24:23,104 - INFO -   [10/21] Scraping: https://protonicnutrition.pk/products/r1-lbs-6lb-by-rule1-proteins-in-pakistan-2/
+2025-12-23 23:24:25,281 - INFO -   [11/21] Scraping: https://protonicnutrition.pk/products/red-rex-beef-mass-plus-10-74lb-by-big-ramy-labs/
+2025-12-23 23:24:27,369 - INFO -   [12/21] Scraping: https://protonicnutrition.pk/products/feast-mode-90-capsules-by-musclemeds/
+2025-12-23 23:24:29,485 - INFO -   [13/21] Scraping: https://protonicnutrition.pk/products/gold-lean-mass-3kg-by-kevin-levrone-signature-series-in-pakistan/
+2025-12-23 23:24:31,766 - INFO -   [14/21] Scraping: https://protonicnutrition.pk/products/anabolic-mass-gainer-3kg-by-kevin-levrone-in-pakistan-lahore/
+2025-12-23 23:24:33,948 - INFO -   [15/21] Scraping: https://protonicnutrition.pk/products/anabolic-peak-12lbs-by-inner-armour-in-pakistan/
+2025-12-23 23:24:36,087 - INFO -   [16/21] Scraping: https://protonicnutrition.pk/products/r1-lbs-12-1lb-by-rule1-proteins/
+2025-12-23 23:24:38,174 - INFO -   [17/21] Scraping: https://protonicnutrition.pk/products/anabolic-mass-gainer-15lb-by-pro-science-nutra/
+2025-12-23 23:24:40,289 - INFO -   [18/21] Scraping: https://protonicnutrition.pk/products/napalm-mass-7kg-by-fitness-authority/
+2025-12-23 23:24:42,452 - INFO -   [19/21] Scraping: https://protonicnutrition.pk/products/red-rex-big-mass-gainer-12lb-by-big-ramy-labs/
+2025-12-23 23:24:44,576 - INFO -   [20/21] Scraping: https://protonicnutrition.pk/products/anabol-hardcore-60-capsules-by-nutrex-research-in-pakistan/
+2025-12-23 23:24:46,674 - INFO -   [21/21] Scraping: https://protonicnutrition.pk/products/hard-mass-gainer-15lbs-by-inner-armour/
+2025-12-23 23:24:48,787 - INFO - Saved data to E:\New folder\Ibrahim\protonic_scraper\data\categories\weight_gainers.json
+2025-12-23 23:24:48,787 - INFO - 
+==================================================
+2025-12-23 23:24:48,787 - INFO - Scraping category: weight_loss
+2025-12-23 23:24:48,787 - INFO - ==================================================
+2025-12-23 23:24:48,788 - INFO -   Fetching page 1: https://protonicnutrition.pk/collections/weight-loss/
+2025-12-23 23:24:50,855 - INFO -   Found 23 products on page 1
+2025-12-23 23:24:50,887 - INFO -   Fetching page 2: https://protonicnutrition.pk/collections/weight-loss/page/2/
+2025-12-23 23:24:53,989 - INFO -   Found 2 products on page 2
+2025-12-23 23:24:54,009 - INFO - Found 25 unique products in weight_loss
+2025-12-23 23:24:54,010 - INFO -   [1/25] Scraping: https://protonicnutrition.pk/products/cla-120-soft-gels-by-core-champs/
+2025-12-23 23:24:56,099 - INFO -   [2/25] Scraping: https://protonicnutrition.pk/products/l-carnitine-1000-120-capsules-by-nutrex-research/
+2025-12-23 23:24:58,185 - INFO -   [3/25] Scraping: https://protonicnutrition.pk/products/black-spider-100-capsules-by-cloma-pharma/
+2025-12-23 23:25:00,262 - INFO -   [4/25] Scraping: https://protonicnutrition.pk/products/lipo-6-black-intense-uc-60-black-caps-by-nutrex-research/
+2025-12-23 23:25:02,350 - INFO -   [5/25] Scraping: https://protonicnutrition.pk/products/carnivor-shred-4-5lb-by-musclemeds-in-pakistan/
+2025-12-23 23:25:04,462 - INFO -   [6/25] Scraping: https://protonicnutrition.pk/products/nitrotech-ripped-4lbs-by-muscletech-in-pakistan/
+2025-12-23 23:25:06,651 - INFO -   [7/25] Scraping: https://protonicnutrition.pk/products/lipo-6-hardcore-60-capsules-by-nutrex-research-in-pakistan/
+2025-12-23 23:25:08,759 - INFO -   [8/25] Scraping: https://protonicnutrition.pk/products/l-carnitine-60-capsules-by-gat-sport-in-pakistan/
+2025-12-23 23:25:10,829 - INFO -   [9/25] Scraping: https://protonicnutrition.pk/products/l-carnitine-xs-4000mg-31-servings-by-ronnie-coleman/
+2025-12-23 23:25:12,939 - INFO -   [10/25] Scraping: https://protonicnutrition.pk/products/anabolic-oxy-clen-90-tablets-by-kevin-levrone-signature-series/
+2025-12-23 23:25:15,024 - INFO -   [11/25] Scraping: https://protonicnutrition.pk/products/hydroxycut-hardcore-elite-100-capsules-by-muscletech-in-pakistan/
+2025-12-23 23:25:17,097 - INFO -   [12/25] Scraping: https://protonicnutrition.pk/products/animal-cuts-42-packs-by-universal-nutrition/
+2025-12-23 23:25:19,167 - INFO -   [13/25] Scraping: https://protonicnutrition.pk/products/cla-carnitine-50-servings-by-bpi-sports-in-pakistan/
+2025-12-23 23:25:21,256 - INFO -   [14/25] Scraping: https://protonicnutrition.pk/products/l-arginine-1000-120-capsules-by-nutrex-research/
+2025-12-23 23:25:23,326 - INFO -   [15/25] Scraping: https://protonicnutrition.pk/products/animal-cuts-powder-42-servings-by-universal-nutrition/
+2025-12-23 23:25:25,396 - INFO -   [16/25] Scraping: https://protonicnutrition.pk/products/lipo6-black-60-black-capsules/
+2025-12-23 23:25:27,485 - INFO -   [17/25] Scraping: https://protonicnutrition.pk/products/l-carnitine-90-tablets-by-myprotein/
+2025-12-23 23:25:29,543 - INFO -   [18/25] Scraping: https://protonicnutrition.pk/products/kutz-6-fat-burner-60-tablets-by-biogenesis/
+2025-12-23 23:25:31,661 - INFO -   [19/25] Scraping: https://protonicnutrition.pk/products/the-ripper-30-servings-by-cobra-labs/
+2025-12-23 23:25:33,741 - INFO -   [20/25] Scraping: https://protonicnutrition.pk/products/lipo6-black-hers-60-capsules-by-nutrex-research/
+2025-12-23 23:25:35,837 - INFO -   [21/25] Scraping: https://protonicnutrition.pk/products/l-carnitine-3000-31-servings-by-nutrex-research/
+2025-12-23 23:25:37,922 - INFO -   [22/25] Scraping: https://protonicnutrition.pk/products/lipo-6-black-120-capsules-by-nutrex-research/
+2025-12-23 23:25:40,011 - INFO -   [23/25] Scraping: https://protonicnutrition.pk/products/anabol-hardcore-ripped-60-liquid-caps-by-nutrex-research/
+2025-12-23 23:25:42,129 - INFO -   [24/25] Scraping: https://protonicnutrition.pk/products/outlift-burn-pre-workout-22-servings-by-nutrex-research/
+2025-12-23 23:25:44,244 - INFO -   [25/25] Scraping: https://protonicnutrition.pk/products/c4-ripped-30-servings-by-cellucor-in-pakistan/
+2025-12-23 23:25:46,360 - INFO - Saved data to E:\New folder\Ibrahim\protonic_scraper\data\categories\weight_loss.json
+2025-12-23 23:25:46,361 - INFO - 
+==================================================
+2025-12-23 23:25:46,361 - INFO - Scraping category: vitamins_minerals
+2025-12-23 23:25:46,362 - INFO - ==================================================
+2025-12-23 23:25:46,362 - INFO -   Fetching page 1: https://protonicnutrition.pk/collections/multivitamins-in-pakistan/
+2025-12-23 23:25:48,426 - INFO -   Found 23 products on page 1
+2025-12-23 23:25:48,452 - INFO -   Fetching page 2: https://protonicnutrition.pk/collections/multivitamins-in-pakistan/page/2/
+2025-12-23 23:25:51,241 - INFO -   Found 6 products on page 2
+2025-12-23 23:25:51,264 - INFO - Found 29 unique products in vitamins_minerals
+2025-12-23 23:25:51,264 - INFO -   [1/29] Scraping: https://protonicnutrition.pk/products/platinum-omega-fish-oil-100-softgels-by-muscletech-in-pakistan/
+2025-12-23 23:25:53,416 - INFO -   [2/29] Scraping: https://protonicnutrition.pk/products/cla-120-soft-gels-by-core-champs/
+2025-12-23 23:25:55,505 - INFO -   [3/29] Scraping: https://protonicnutrition.pk/products/mens-multi-test-150-tablets-by-gat-sport/
+2025-12-23 23:25:57,583 - INFO -   [4/29] Scraping: https://protonicnutrition.pk/products/collagen-peptides-20-servings-by-rule1-protein/
+2025-12-23 23:25:59,733 - INFO -   [5/29] Scraping: https://protonicnutrition.pk/products/omega-3-fish-oil-1000mg-120-soft-gels-by-core-champs/
+2025-12-23 23:26:01,898 - INFO -   [6/29] Scraping: https://protonicnutrition.pk/products/fish-oil-100-soft-gels-by-pro-science-nutra/
+2025-12-23 23:26:04,094 - INFO -   [7/29] Scraping: https://protonicnutrition.pk/products/l-carnitine-60-capsules-by-gat-sport-in-pakistan/
+2025-12-23 23:26:06,992 - INFO -   [8/29] Scraping: https://protonicnutrition.pk/products/l-arginine-120-tablets-by-core-champs/
+2025-12-23 23:26:08,950 - INFO -   [9/29] Scraping: https://protonicnutrition.pk/products/multi-test-90-tablets-by-pro-science-nutra/
+2025-12-23 23:26:10,899 - INFO -   [10/29] Scraping: https://protonicnutrition.pk/products/feast-mode-90-capsules-by-musclemeds/
+2025-12-23 23:26:12,865 - INFO -   [11/29] Scraping: https://protonicnutrition.pk/products/joint-support-60-tablets-by-gat-sport/
+2025-12-23 23:26:14,818 - INFO -   [12/29] Scraping: https://protonicnutrition.pk/products/vitadapt-90-tablets-by-nutrex-research/
+2025-12-23 23:26:16,818 - INFO -   [13/29] Scraping: https://protonicnutrition.pk/products/r1-mens-train-daily-90-tablets-by-rule1-protein/
+2025-12-23 23:26:18,984 - INFO -   [14/29] Scraping: https://protonicnutrition.pk/products/l-arginine-180-tablets-by-gat-sport/
+2025-12-23 23:26:21,137 - INFO -   [15/29] Scraping: https://protonicnutrition.pk/products/zmag-t-90-veg-capsules-by-gat-sport/
+2025-12-23 23:26:23,340 - INFO -   [16/29] Scraping: https://protonicnutrition.pk/products/platinum-multi-vitamin-90-tablets-by-muscletech-in-pakistan/
+2025-12-23 23:26:25,720 - INFO -   [17/29] Scraping: https://protonicnutrition.pk/products/gold-cla-180-capsules-by-kevin-levrone-signature-series/
+2025-12-23 23:26:28,106 - INFO -   [18/29] Scraping: https://protonicnutrition.pk/products/vitamint-90-tablets-by-musclemeds/
+2025-12-23 23:26:30,539 - INFO -   [19/29] Scraping: https://protonicnutrition.pk/products/animal-pak-44-packs-by-universal/
+2025-12-23 23:26:32,909 - INFO -   [20/29] Scraping: https://protonicnutrition.pk/products/opti-men-150-tablets-by-optimum-nutrition-2/
+2025-12-23 23:26:35,232 - INFO -   [21/29] Scraping: https://protonicnutrition.pk/products/r1-fish-oil-100-softgels-by-rule1-proteins-in-pakistan/
+2025-12-23 23:26:37,567 - INFO -   [22/29] Scraping: https://protonicnutrition.pk/products/gold-l-arginine-1000-120-tablets-by-kevin-levrone-signature-series/
+2025-12-23 23:26:39,945 - INFO -   [23/29] Scraping: https://protonicnutrition.pk/products/multi-vitamin-daily-health-support-100-tablets-by-dynamik-muscle/
+2025-12-23 23:26:42,051 - INFO -   [24/29] Scraping: https://protonicnutrition.pk/products/l-citrulline-60-servings-by-insane-labz-in-pakistan/
+2025-12-23 23:26:44,491 - INFO -   [25/29] Scraping: https://protonicnutrition.pk/products/collagen-25-servings-by-enhanced-labs/
+2025-12-23 23:26:47,027 - INFO -   [26/29] Scraping: https://protonicnutrition.pk/products/mens-multi-test-60-tablets-by-gat-sport/
+2025-12-23 23:26:49,394 - INFO -   [27/29] Scraping: https://protonicnutrition.pk/products/anabol-hardcore-ripped-60-liquid-caps-by-nutrex-research/
+2025-12-23 23:26:51,747 - INFO -   [28/29] Scraping: https://protonicnutrition.pk/products/multi-vitamins-100-tablets-by-dexter-jackson/
+2025-12-23 23:26:54,152 - INFO -   [29/29] Scraping: https://protonicnutrition.pk/products/multi-vitamin-120-tablets-by-core-champs/
+2025-12-23 23:26:56,564 - INFO - Saved data to E:\New folder\Ibrahim\protonic_scraper\data\categories\vitamins_minerals.json
+2025-12-23 23:26:56,566 - INFO - 
+==================================================
+2025-12-23 23:26:56,566 - INFO - Scraping category: amino_acids
+2025-12-23 23:26:56,567 - INFO - ==================================================
+2025-12-23 23:26:56,569 - INFO -   Fetching page 1: https://protonicnutrition.pk/collections/amino-acids-in-pakistan/
+2025-12-23 23:26:58,906 - INFO -   Found 29 products on page 1
+2025-12-23 23:26:58,987 - INFO -   Fetching page 2: https://protonicnutrition.pk/collections/amino-acids-in-pakistan/page/2/
+2025-12-23 23:27:01,992 - INFO -   Found 6 products on page 2
+2025-12-23 23:27:02,039 - INFO - Found 35 unique products in amino_acids
+2025-12-23 23:27:02,040 - INFO -   [1/35] Scraping: https://protonicnutrition.pk/products/r1-essential-amino9-30-servings-by-rule1-proteins-in-pakistan/
+2025-12-23 23:27:04,470 - INFO -   [2/35] Scraping: https://protonicnutrition.pk/products/best-bcaa-30-servings-by-bpi-sports/
+2025-12-23 23:27:06,860 - INFO -   [3/35] Scraping: https://protonicnutrition.pk/products/xtend-original-x-30-servings-by-scivation/
+2025-12-23 23:27:09,321 - INFO -   [4/35] Scraping: https://protonicnutrition.pk/products/red-rex-bcaa-30-servings-by-big-ramy-labs/
+2025-12-23 23:27:11,855 - INFO -   [5/35] Scraping: https://protonicnutrition.pk/products/confined-eaa-bcaa-30-servings-by-condemned-labz/
+2025-12-23 23:27:14,299 - INFO -   [6/35] Scraping: https://protonicnutrition.pk/products/l-arginine-1000mg-60-tablets-by-biogenesis/
+2025-12-23 23:27:16,451 - INFO -   [7/35] Scraping: https://protonicnutrition.pk/products/animal-m-stak-21-packs-by-universal-nutrition/
+2025-12-23 23:27:18,584 - INFO -   [8/35] Scraping: https://protonicnutrition.pk/products/aminox-eaa-25-servings-by-bsn-nutrition/
+2025-12-23 23:27:20,734 - INFO -   [9/35] Scraping: https://protonicnutrition.pk/products/l-citrulline-100-servings-by-kaged-muscle/
+2025-12-23 23:27:22,875 - INFO -   [10/35] Scraping: https://protonicnutrition.pk/products/r1-citrulline-60-servings-by-rule1/
+2025-12-23 23:27:24,972 - INFO -   [11/35] Scraping: https://protonicnutrition.pk/products/glutamine-5000mg-60-servings-by-core-champs/
+2025-12-23 23:27:27,085 - INFO -   [12/35] Scraping: https://protonicnutrition.pk/products/l-arginine-120-tablets-by-core-champs/
+2025-12-23 23:27:29,259 - INFO -   [13/35] Scraping: https://protonicnutrition.pk/products/eaa-hydration-30-servings-by-nutrex-research/
+2025-12-23 23:27:31,637 - INFO -   [14/35] Scraping: https://protonicnutrition.pk/products/r1-bcaas-30-servings-by-rule1-proteins/
+2025-12-23 23:27:34,067 - INFO -   [15/35] Scraping: https://protonicnutrition.pk/products/xtend-x-the-original-90-servings-by-scivation-in-pakistan/
+2025-12-23 23:27:36,630 - INFO -   [16/35] Scraping: https://protonicnutrition.pk/products/glutamine-pure-300g-by-nutrex-research/
+2025-12-23 23:27:39,034 - INFO -   [17/35] Scraping: https://protonicnutrition.pk/products/amino-tone-eaa-30-servings-by-ronnie-coleman/
+2025-12-23 23:27:41,512 - INFO -   [18/35] Scraping: https://protonicnutrition.pk/products/l-arginine-1000-120-capsules-by-nutrex-research/
+2025-12-23 23:27:43,917 - INFO -   [19/35] Scraping: https://protonicnutrition.pk/products/cla-carnitine-50-servings-by-bpi-sports-in-pakistan/
+2025-12-23 23:27:46,288 - INFO -   [20/35] Scraping: https://protonicnutrition.pk/products/ice-hydro-amino-30-servings-by-fitness-authority/
+2025-12-23 23:27:48,743 - INFO -   [21/35] Scraping: https://protonicnutrition.pk/products/amino-build-40-servings-by-muscletech/
+2025-12-23 23:27:51,255 - INFO -   [22/35] Scraping: https://protonicnutrition.pk/products/carnivor-beef-aminos-300-tablets-by-musclemeds/
+2025-12-23 23:27:53,362 - INFO -   [23/35] Scraping: https://protonicnutrition.pk/products/l-arginine-1000mg-100-tablets-by-pro-science-nutra/
+2025-12-23 23:27:55,499 - INFO -   [24/35] Scraping: https://protonicnutrition.pk/products/ice-citrulline-300g-by-fitness-authority/
+2025-12-23 23:27:57,604 - INFO -   [25/35] Scraping: https://protonicnutrition.pk/products/mega-sport-amino-hardcore-325-tablets-in-pakistan/
+2025-12-23 23:27:59,723 - INFO -   [26/35] Scraping: https://protonicnutrition.pk/products/l-arginine-180-tablets-by-gat-sport/
+2025-12-23 23:28:01,928 - INFO -   [27/35] Scraping: https://protonicnutrition.pk/products/platinum-100-percent-eaa-30-servings-by-muscletech/
+2025-12-23 23:28:04,093 - INFO -   [28/35] Scraping: https://protonicnutrition.pk/products/xtend-eaa-40-servings-by-scivation/
+2025-12-23 23:28:06,245 - INFO -   [29/35] Scraping: https://protonicnutrition.pk/products/l-citrulline-2000mg-90-servings-by-core-champs/
+2025-12-23 23:28:08,374 - INFO -   [30/35] Scraping: https://protonicnutrition.pk/products/r1-bcaas-60-servings-by-rule1-proteins-in-pakistan/
+2025-12-23 23:28:10,695 - INFO -   [31/35] Scraping: https://protonicnutrition.pk/products/gold-l-arginine-1000-120-tablets-by-kevin-levrone-signature-series/
+2025-12-23 23:28:12,851 - INFO -   [32/35] Scraping: https://protonicnutrition.pk/products/l-citrulline-60-servings-by-insane-labz-in-pakistan/
+2025-12-23 23:28:15,003 - INFO -   [33/35] Scraping: https://protonicnutrition.pk/products/bcaa-revolution-30-servings-by-musclesport/
+2025-12-23 23:28:17,226 - INFO -   [34/35] Scraping: https://protonicnutrition.pk/products/gold-bcaa-211-30-servings-by-kevin-levrone-signature-series/
+2025-12-23 23:28:19,345 - INFO -   [35/35] Scraping: https://protonicnutrition.pk/products/demon-bcaa-60-servings-by-insane-labz-in-pakistan/
+2025-12-23 23:28:21,550 - INFO - Saved data to E:\New folder\Ibrahim\protonic_scraper\data\categories\amino_acids.json
+2025-12-23 23:28:21,550 - INFO - 
+==================================================
+2025-12-23 23:28:21,551 - INFO - Scraping category: performance
+2025-12-23 23:28:21,551 - INFO - ==================================================
+2025-12-23 23:28:21,552 - INFO -   Fetching page 1: https://protonicnutrition.pk/collections/performance/
+2025-12-23 23:28:23,814 - INFO -   Found 32 products on page 1
+2025-12-23 23:28:23,859 - INFO -   Fetching page 2: https://protonicnutrition.pk/collections/performance/page/2/
+2025-12-23 23:28:26,996 - INFO -   Found 31 products on page 2
+2025-12-23 23:28:27,019 - INFO -   Fetching page 3: https://protonicnutrition.pk/collections/performance/page/3/
+2025-12-23 23:28:30,027 - INFO -   Found 21 products on page 3
+2025-12-23 23:28:30,052 - INFO - Found 84 unique products in performance
+2025-12-23 23:28:30,052 - INFO -   [1/84] Scraping: https://protonicnutrition.pk/products/maniac-30-servings-by-terror-labz/
+2025-12-23 23:28:32,181 - INFO -   [2/84] Scraping: https://protonicnutrition.pk/products/anabolic-crea10-30-servings-by-kevin-levrone-signature-series/
+2025-12-23 23:28:34,275 - INFO -   [3/84] Scraping: https://protonicnutrition.pk/products/cell-tech-creactor-120-servings-by-muscletech-in-pakistan/
+2025-12-23 23:28:36,410 - INFO -   [4/84] Scraping: https://protonicnutrition.pk/products/neuro-core-pre-workout-40-servings-by-fitness-authority/
+2025-12-23 23:28:38,507 - INFO -   [5/84] Scraping: https://protonicnutrition.pk/products/animal-m-stak-21-packs-by-universal-nutrition/
+2025-12-23 23:28:40,574 - INFO -   [6/84] Scraping: https://protonicnutrition.pk/products/c4-original-60-servings-by-cellucor-in-pakistan/
+2025-12-23 23:28:42,656 - INFO -   [7/84] Scraping: https://protonicnutrition.pk/products/creatine-monohydrate-powder-5000mg-60-servings-by-core-champs/
+2025-12-23 23:28:44,807 - INFO -   [8/84] Scraping: https://protonicnutrition.pk/products/n-o-xplode-30-servings-by-bsn/
+2025-12-23 23:28:46,924 - INFO -   [9/84] Scraping: https://protonicnutrition.pk/products/hydroxycut-hardcore-elite-100-capsules-by-muscletech-in-pakistan/
+2025-12-23 23:28:48,984 - INFO -   [10/84] Scraping: https://protonicnutrition.pk/products/creatine-monohydrate-powder-500g-by-kaged/
+2025-12-23 23:28:51,083 - INFO -   [11/84] Scraping: https://protonicnutrition.pk/products/psychotic-test-30-servings-by-insanelabz-in-pakistan/
+2025-12-23 23:28:53,164 - INFO -   [12/84] Scraping: https://protonicnutrition.pk/products/warrior-creatine-300g-by-warrior-suppssupps/
+2025-12-23 23:28:55,243 - INFO -   [13/84] Scraping: https://protonicnutrition.pk/products/ice-creatine-300g-by-fitness-authority/
+2025-12-23 23:28:57,396 - INFO -   [14/84] Scraping: https://protonicnutrition.pk/products/anabolic-creatine-600g-by-kevin-levrone-signature-series/
+2025-12-23 23:28:59,492 - INFO -   [15/84] Scraping: https://protonicnutrition.pk/products/r1-creatine-75-servings-by-ruleone-proteins-in-pakistan/
+2025-12-23 23:29:01,587 - INFO -   [16/84] Scraping: https://protonicnutrition.pk/products/vitamint-90-tablets-by-musclemeds/
+2025-12-23 23:29:03,682 - INFO -   [17/84] Scraping: https://protonicnutrition.pk/products/convict-high-stim-pre-workout-50-servings-by-condemned-labz/
+2025-12-23 23:29:05,812 - INFO -   [18/84] Scraping: https://protonicnutrition.pk/products/outrage-pre-workout-30-servings-by-nutrex-research/
+2025-12-23 23:29:08,007 - INFO -   [19/84] Scraping: https://protonicnutrition.pk/products/scatter-brain-222g-by-kevin-levrone-in-pakistan/
+2025-12-23 23:29:10,215 - INFO -   [20/84] Scraping: https://protonicnutrition.pk/products/creatine-powder-66-servings-by-skull-labs-in-pakistan/
+2025-12-23 23:29:12,368 - INFO -   [21/84] Scraping: https://protonicnutrition.pk/products/gold-creatine-300g-pack-of-2-by-kevin-levrone-signature-series/
+2025-12-23 23:29:14,570 - INFO -   [22/84] Scraping: https://protonicnutrition.pk/products/stemtropin-60-capsules-by-musclemeds/
+2025-12-23 23:29:16,726 - INFO -   [23/84] Scraping: https://protonicnutrition.pk/products/the-curse-creatine-500g-by-jnx-sports/
+2025-12-23 23:29:18,907 - INFO -   [24/84] Scraping: https://protonicnutrition.pk/products/abe-pump-40-servings-by-applied-nutrition/
+2025-12-23 23:29:21,044 - INFO -   [25/84] Scraping: https://protonicnutrition.pk/products/anabolic-creatine-200-servings-by-kevin-levrone-signature-series/
+2025-12-23 23:29:23,205 - INFO -   [26/84] Scraping: https://protonicnutrition.pk/products/outlift-amped-high-stim-pre-workout-22-servings-by-nutrex-research/
+2025-12-23 23:29:25,400 - INFO -   [27/84] Scraping: https://protonicnutrition.pk/products/psychotic-pre-workout-35-servings-by-insane-labz-in-pakistan/
+2025-12-23 23:29:28,482 - INFO -   [28/84] Scraping: https://protonicnutrition.pk/products/anabolic-creatine-300g-pack-of-2-by-kevin-levrone-signature-series/
+2025-12-23 23:29:30,568 - INFO -   [29/84] Scraping: https://protonicnutrition.pk/products/testrol-60-tablets-by-gat-sports/
+2025-12-23 23:29:32,804 - INFO -   [30/84] Scraping: https://protonicnutrition.pk/products/yeah-buddy-30-servings-by-ronnie-coleman-2/
+2025-12-23 23:29:34,958 - INFO -   [31/84] Scraping: https://protonicnutrition.pk/products/micronized-creatine-powder-300g-by-optimum-nutrition-in-pakistan/
+2025-12-23 23:29:37,198 - INFO -   [32/84] Scraping: https://protonicnutrition.pk/products/creatine-monohydrate-300g-by-gat-sport/
+2025-12-23 23:29:39,625 - INFO -   [33/84] Scraping: https://protonicnutrition.pk/products/convict-pre-workout-2-0-25-servings-by-condemned-labs/
+2025-12-23 23:29:42,008 - INFO -   [34/84] Scraping: https://protonicnutrition.pk/products/l-arginine-1000-120-capsules-by-nutrex-research/
+2025-12-23 23:29:44,381 - INFO -   [35/84] Scraping: https://protonicnutrition.pk/products/creatine-monohydrate-250g-by-myprotein/
+2025-12-23 23:29:46,861 - INFO -   [36/84] Scraping: https://protonicnutrition.pk/products/amino-build-40-servings-by-muscletech/
+2025-12-23 23:29:49,241 - INFO -   [37/84] Scraping: https://protonicnutrition.pk/products/red-rex-creatine-300g-by-big-ramy-labs/
+2025-12-23 23:29:51,633 - INFO -   [38/84] Scraping: https://protonicnutrition.pk/products/nitro-lift-pre-workout-30-servings-by-musclemeds/
+2025-12-23 23:29:54,034 - INFO -   [39/84] Scraping: https://protonicnutrition.pk/products/nitraflex-30-servings-by-gat-sport-in-pakistan/
+2025-12-23 23:29:56,556 - INFO -   [40/84] Scraping: https://protonicnutrition.pk/products/creatine-xs-120-serving-by-ronnie-coleman-signature-series/
+2025-12-23 23:29:58,984 - INFO -   [41/84] Scraping: https://protonicnutrition.pk/products/platinum-creatine-400g-80-servings-by-muscletech/
+2025-12-23 23:30:01,323 - INFO -   [42/84] Scraping: https://protonicnutrition.pk/products/n-o-xplode-60-servings-by-bsn-in-pakistan/
+2025-12-23 23:30:03,701 - INFO -   [43/84] Scraping: https://protonicnutrition.pk/products/bad-ass-pump-stim-free-pre-workout-20-servings-by-bad-ass-nutrition/
+2025-12-23 23:30:06,098 - INFO -   [44/84] Scraping: https://protonicnutrition.pk/products/l-citrulline-60-servings-by-insane-labz-in-pakistan/
+2025-12-23 23:30:08,463 - INFO -   [45/84] Scraping: https://protonicnutrition.pk/products/gold-creatine-200-serving-by-kevin-levrone-signature-series-in-pakistan/
+2025-12-23 23:30:10,804 - INFO -   [46/84] Scraping: https://protonicnutrition.pk/products/c4-ripped-30-servings-by-cellucor-in-pakistan/
+2025-12-23 23:30:13,207 - INFO -   [47/84] Scraping: https://protonicnutrition.pk/products/testrol-gold-es-60-tablets-by-gat-sports/
+2025-12-23 23:30:15,572 - INFO -   [48/84] Scraping: https://protonicnutrition.pk/products/c4-original-50-servings-by-cellucor/
+2025-12-23 23:30:17,956 - INFO -   [49/84] Scraping: https://protonicnutrition.pk/products/animal-stak-21-packs-by-universal-nutrition/
+2025-12-23 23:30:20,357 - INFO -   [50/84] Scraping: https://protonicnutrition.pk/products/micronized-creatine-monohydrate-250g-by-applied-nutriton/
+2025-12-23 23:30:22,914 - INFO -   [51/84] Scraping: https://protonicnutrition.pk/products/shaaboom-pump-30-servings-by-kevin-levrone-signature-series-in-pakistan/
+2025-12-23 23:30:25,285 - INFO -   [52/84] Scraping: https://protonicnutrition.pk/products/l-citrulline-100-servings-by-kaged-muscle/
+2025-12-23 23:30:27,677 - INFO -   [53/84] Scraping: https://protonicnutrition.pk/products/one-raw-creatine-100-servings-by-zoomadlabs/
+2025-12-23 23:30:30,168 - INFO -   [54/84] Scraping: https://protonicnutrition.pk/products/psychotic-pre-workout-60-servings-by-insane-labz/
+2025-12-23 23:30:32,582 - INFO -   [55/84] Scraping: https://protonicnutrition.pk/products/beast-pre-workout-20-servings-by-galvanize-nutrition/
+2025-12-23 23:30:35,004 - INFO -   [56/84] Scraping: https://protonicnutrition.pk/products/vapor-x5-pre-workout-30-servings-by-muscletech/
+2025-12-23 23:30:37,437 - INFO -   [57/84] Scraping: https://protonicnutrition.pk/products/creatine-revolution-300g-by-musclesport/
+2025-12-23 23:30:39,848 - INFO -   [58/84] Scraping: https://protonicnutrition.pk/products/pure-creatine-100-servings-by-quamtrax-nutrition-in-pakistan/
+2025-12-23 23:30:42,176 - INFO -   [59/84] Scraping: https://protonicnutrition.pk/products/celltech-3lb-by-muscletech-in-pakistan/
+2025-12-23 23:30:44,565 - INFO -   [60/84] Scraping: https://protonicnutrition.pk/products/mutant-creatine-300g-by-mutant/
+2025-12-23 23:30:47,117 - INFO -   [61/84] Scraping: https://protonicnutrition.pk/products/fury-pump-30-servings-by-galvanize-nutrition/
+2025-12-23 23:30:49,435 - INFO -   [62/84] Scraping: https://protonicnutrition.pk/products/the-ripper-30-servings-by-cobra-labs/
+2025-12-23 23:30:51,783 - INFO -   [63/84] Scraping: https://protonicnutrition.pk/products/the-curse-50-servings-by-jnx-sports-in-pakistan/
+2025-12-23 23:30:54,167 - INFO -   [64/84] Scraping: https://protonicnutrition.pk/products/euophoriq-pre-workout-20-servings-by-muscletech/
+2025-12-23 23:30:56,590 - INFO -   [65/84] Scraping: https://protonicnutrition.pk/products/comgold-creatine-300g-by-kevin-levrone-signature-series-in-pakistan/
+2025-12-23 23:30:59,137 - INFO -   [66/84] Scraping: https://protonicnutrition.pk/products/outlift-burn-pre-workout-22-servings-by-nutrex-research/
+2025-12-23 23:31:01,493 - INFO -   [67/84] Scraping: https://protonicnutrition.pk/products/xtreme-napalm-creatine-66-servings-by-fitness-authority/
+2025-12-23 23:31:03,883 - INFO -   [68/84] Scraping: https://protonicnutrition.pk/products/abe-pre-workout-30-servings-by-applied-nutrition-in-pakistan/
+2025-12-23 23:31:06,264 - INFO -   [69/84] Scraping: https://protonicnutrition.pk/products/nitrotest-30-servings-by-musclemeds-in-pakistan/
+2025-12-23 23:31:08,612 - INFO -   [70/84] Scraping: https://protonicnutrition.pk/products/mens-multi-test-150-tablets-by-gat-sport/
+2025-12-23 23:31:10,979 - INFO -   [71/84] Scraping: https://protonicnutrition.pk/products/anabolic-creatine-300g-by-kevin-levrone-signature-series-in-pakistan/
+2025-12-23 23:31:13,588 - INFO -   [72/84] Scraping: https://protonicnutrition.pk/products/total-war-30-servings-by-redcon1-in-pakistan/
+2025-12-23 23:31:15,913 - INFO -   [73/84] Scraping: https://protonicnutrition.pk/products/multi-test-90-tablets-by-pro-science-nutra/
+2025-12-23 23:31:18,206 - INFO -   [74/84] Scraping: https://protonicnutrition.pk/products/gold-creatine-100-servings-by-kevin-levrone-signature-series/
+2025-12-23 23:31:20,572 - INFO -   [75/84] Scraping: https://protonicnutrition.pk/products/creatine-hcl-75-servings-by-kaged-muscle/
+2025-12-23 23:31:23,058 - INFO -   [76/84] Scraping: https://protonicnutrition.pk/products/cla-carnitine-50-servings-by-bpi-sports-in-pakistan/
+2025-12-23 23:31:25,398 - INFO -   [77/84] Scraping: https://protonicnutrition.pk/products/impact-creatine-1kg-by-myprotein/
+2025-12-23 23:31:27,725 - INFO -   [78/84] Scraping: https://protonicnutrition.pk/products/creatine-drive-300g-by-nutrex-research/
+2025-12-23 23:31:30,030 - INFO -   [79/84] Scraping: https://protonicnutrition.pk/products/zmag-t-90-veg-capsules-by-gat-sport/
+2025-12-23 23:31:32,337 - INFO -   [80/84] Scraping: https://protonicnutrition.pk/products/micronized-creatine-powder-120-servings-by-bpi-sports/
+2025-12-23 23:31:34,724 - INFO -   [81/84] Scraping: https://protonicnutrition.pk/products/pump-xtreme-30-servings-by-pro-science-nutra/
+2025-12-23 23:31:37,137 - INFO -   [82/84] Scraping: https://protonicnutrition.pk/products/creatine-monohydrate-powder-5000mg-60-servings-by-pro-science-nutra/
+2025-12-23 23:31:39,622 - INFO -   [83/84] Scraping: https://protonicnutrition.pk/products/muscle-agression-pump-40-servings-by-fitness-authority/
+2025-12-23 23:31:42,917 - INFO -   [84/84] Scraping: https://protonicnutrition.pk/products/roar-pre-workout-30-servings-by-rule1-proteins/
+2025-12-23 23:31:44,779 - INFO - Saved data to E:\New folder\Ibrahim\protonic_scraper\data\categories\performance.json
+2025-12-23 23:31:44,779 - INFO - 
+==================================================
+2025-12-23 23:31:44,779 - INFO - Scraping category: protein_bars
+2025-12-23 23:31:44,779 - INFO - ==================================================
+2025-12-23 23:31:44,779 - INFO -   Fetching page 1: https://protonicnutrition.pk/collections/protein-meal-bars-in-pakistan/
+2025-12-23 23:31:46,475 - INFO -   Found 1 products on page 1
+2025-12-23 23:31:46,487 - INFO - Found 1 unique products in protein_bars
+2025-12-23 23:31:46,487 - INFO -   [1/1] Scraping: https://protonicnutrition.pk/products/grenade-high-protein-bar-box-of-12-bars-in-pakistan/
+2025-12-23 23:31:48,252 - INFO - Saved data to E:\New folder\Ibrahim\protonic_scraper\data\categories\protein_bars.json
+2025-12-23 23:31:48,252 - INFO - 
+==================================================
+2025-12-23 23:31:48,254 - INFO - Scraping category: gym_accessories
+2025-12-23 23:31:48,254 - INFO - ==================================================
+2025-12-23 23:31:48,254 - INFO -   Fetching page 1: https://protonicnutrition.pk/collections/gym-accessories/
+2025-12-23 23:31:49,952 - INFO -   Found 3 products on page 1
+2025-12-23 23:31:49,964 - INFO - Found 3 unique products in gym_accessories
+2025-12-23 23:31:49,965 - INFO -   [1/3] Scraping: https://protonicnutrition.pk/products/spider-bottle-shaker-bottle-500ml/
+2025-12-23 23:31:51,887 - INFO -   [2/3] Scraping: https://protonicnutrition.pk/products/fitness-sports-classic-protein-mixer-shaker-bottle-24-oz-by-utopia/
+2025-12-23 23:31:53,835 - INFO -   [3/3] Scraping: https://protonicnutrition.pk/products/gold-creatine-300g-pack-of-2-by-kevin-levrone-signature-series/
+2025-12-23 23:31:56,112 - INFO - Saved data to E:\New folder\Ibrahim\protonic_scraper\data\categories\gym_accessories.json
+2025-12-23 23:31:56,113 - INFO - 
+==================================================
+2025-12-23 23:31:56,114 - INFO - Scraping category: protonic_supplements
+2025-12-23 23:31:56,114 - INFO - ==================================================
+2025-12-23 23:31:56,115 - INFO -   Fetching page 1: https://protonicnutrition.pk/collections/protonic-suplements/
+2025-12-23 23:31:58,071 - INFO -   Found 4 products on page 1
+2025-12-23 23:31:58,126 - INFO - Found 4 unique products in protonic_supplements
+2025-12-23 23:31:58,126 - INFO -   [1/4] Scraping: https://protonicnutrition.pk/products/cookies-cream-peanut-butter-500g-by-protonic-nutrition/
+2025-12-23 23:32:00,379 - INFO -   [2/4] Scraping: https://protonicnutrition.pk/products/royal-chocolate-peanut-butter-500g-by-protonic-nutrition/
+2025-12-23 23:32:02,690 - INFO -   [3/4] Scraping: https://protonicnutrition.pk/products/protein-peanut-butter-500g-by-protonic-nutrition/
+2025-12-23 23:32:05,118 - INFO -   [4/4] Scraping: https://protonicnutrition.pk/products/original-peanut-butter-500g-by-protonic-nutrition/
+2025-12-23 23:32:07,476 - INFO - Saved data to E:\New folder\Ibrahim\protonic_scraper\data\categories\protonic_supplements.json
+2025-12-23 23:32:07,513 - INFO - Saved data to E:\New folder\Ibrahim\protonic_scraper\data\products.json
+2025-12-23 23:32:07,514 - INFO - 
+============================================================
+2025-12-23 23:32:07,515 - INFO - SCRAPING COMPLETE
+2025-12-23 23:32:07,518 - INFO - ============================================================
+2025-12-23 23:32:07,519 - INFO - Total unique products: 217
+2025-12-23 23:32:07,519 - INFO - 
+Products per category:
+2025-12-23 23:32:07,521 - INFO -   - protein_powder: 42
+2025-12-23 23:32:07,522 - INFO -   - weight_gainers: 21
+2025-12-23 23:32:07,524 - INFO -   - weight_loss: 25
+2025-12-23 23:32:07,524 - INFO -   - vitamins_minerals: 29
+2025-12-23 23:32:07,525 - INFO -   - amino_acids: 35
+2025-12-23 23:32:07,526 - INFO -   - performance: 84
+2025-12-23 23:32:07,526 - INFO -   - protein_bars: 1
+2025-12-23 23:32:07,527 - INFO -   - gym_accessories: 3
+2025-12-23 23:32:07,529 - INFO -   - protonic_supplements: 4
+2025-12-23 23:32:07,530 - INFO - 
+Data saved to: E:\New folder\Ibrahim\protonic_scraper\data
+2025-12-23 23:32:07,532 - INFO - ============================================================

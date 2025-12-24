@@ -1,0 +1,24 @@
+[
+  {
+    "url": "https://protonicnutrition.pk/products/grenade-high-protein-bar-box-of-12-bars-in-pakistan/",
+    "scraped_at": "2025-12-23T23:31:48.182846",
+    "name": "Grenade High Protein Bar (Box Of 12 bars)",
+    "price": {
+      "raw": "₨20,000 Original price was: ₨20,000.₨16,000Current price is: ₨16,000.",
+      "currency": "PKR",
+      "original_price": 20000.0,
+      "current_price": 20000.0
+    },
+    "description": "",
+    "images": [
+      "https://protonicnutrition.pk/wp-content/uploads/2023/05/Bar.jpg",
+      "https://protonicnutrition.pk/wp-content/uploads/2023/05/Screenshot_20230515_232112_Chrome.jpg",
+      "https://protonicnutrition.pk/wp-content/uploads/2023/05/Bar-148x77.jpg",
+      "https://protonicnutrition.pk/wp-content/uploads/2023/05/Screenshot_20230515_232112_Chrome-148x220.jpg"
+    ],
+    "sku": null,
+    "categories_on_page": [],
+    "in_stock": true,
+    "category": "protein_bars"
+  }
+]

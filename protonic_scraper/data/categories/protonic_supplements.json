@@ -1,0 +1,87 @@
+[
+  {
+    "url": "https://protonicnutrition.pk/products/cookies-cream-peanut-butter-500g-by-protonic-nutrition/",
+    "scraped_at": "2025-12-23T23:32:00.190771",
+    "name": "Cookies & Cream Peanut Butter 500g By Protonic Nutrition",
+    "price": {
+      "raw": "₨25,000 Original price was: ₨25,000.₨21,000Current price is: ₨21,000.",
+      "currency": "PKR",
+      "original_price": 25000.0,
+      "current_price": 25000.0
+    },
+    "description": "Cookies & Cream Peanut Butter By Protonic Nutrition\nSpecifications:\nNo Sugar Added\nAll Natural Home Made\nNo Preservatives\n500g Of Crunchy Peanut Butter\nCookie Biscuits Added To Maximize Taste\nBenefits:\nWeight Loss\nHeart Healthy\nPromotes Strong Bones\nEach 2-tablespoon serving of  protein peanut butter contains more than 8g of protein, 2 g of dietary fiber, 208 milligrams of potassium, more than half a gram of iron, 24 micro milligrams of folate, 190 calories and 2 gram of sugars. It fits a bodybuilder’s nutrition needs perfectly by supporting intense weightlifting.\nDisclaimer: This Product is not intended to cure any kind of disease. Please Be Noted this is a homemade product and is not approved by FDA or health Authorities, Consumer May only buy with his/her consent.\nWarning: People Having Peanut Or Nut Allergy Should Not Consume This Product",
+    "images": [
+      "https://protonicnutrition.pk/wp-content/uploads/2021/04/Cookies-Cream-Peanut-Butter-500g-scaled.jpg",
+      "https://protonicnutrition.pk/wp-content/uploads/2021/04/Cookies-Cream-Nutrition-Facts.jpg",
+      "https://protonicnutrition.pk/wp-content/uploads/2021/04/Cookies-Cream-Peanut-Butter-500g-scaled-148x115.jpg",
+      "https://protonicnutrition.pk/wp-content/uploads/2021/04/Cookies-Cream-Nutrition-Facts-148x102.jpg"
+    ],
+    "sku": null,
+    "categories_on_page": [],
+    "in_stock": true,
+    "category": "protonic_supplements"
+  },
+  {
+    "url": "https://protonicnutrition.pk/products/royal-chocolate-peanut-butter-500g-by-protonic-nutrition/",
+    "scraped_at": "2025-12-23T23:32:02.443296",
+    "name": "Royal Chocolate Peanut Butter 500g By Protonic Nutrition",
+    "price": {
+      "raw": "₨3,000 Original price was: ₨3,000.₨1,400Current price is: ₨1,400.",
+      "currency": "PKR",
+      "original_price": 3000.0,
+      "current_price": 3000.0
+    },
+    "description": "",
+    "images": [
+      "https://protonicnutrition.pk/wp-content/uploads/2019/01/PicsArt_06-27-02.30.04-scaled-1.jpg"
+    ],
+    "sku": null,
+    "categories_on_page": [],
+    "in_stock": true,
+    "category": "protonic_supplements"
+  },
+  {
+    "url": "https://protonicnutrition.pk/products/protein-peanut-butter-500g-by-protonic-nutrition/",
+    "scraped_at": "2025-12-23T23:32:04.884242",
+    "name": "Protein Peanut Butter 500g By Protonic Nutrition",
+    "price": {
+      "raw": "₨2,000 Original price was: ₨2,000.₨1,100Current price is: ₨1,100.",
+      "currency": "PKR",
+      "original_price": 2000.0,
+      "current_price": 2000.0
+    },
+    "description": "",
+    "images": [
+      "https://protonicnutrition.pk/wp-content/uploads/2019/01/PicsArt_06-27-02.30.28-scaled-1.jpg",
+      "https://protonicnutrition.pk/wp-content/uploads/2020/06/IMG-20200618-WA0172.jpg",
+      "https://protonicnutrition.pk/wp-content/uploads/2019/01/PicsArt_06-27-02.30.28-scaled-1-148x83.jpg",
+      "https://protonicnutrition.pk/wp-content/uploads/2020/06/IMG-20200618-WA0172-148x102.jpg"
+    ],
+    "sku": null,
+    "categories_on_page": [],
+    "in_stock": true,
+    "category": "protonic_supplements"
+  },
+  {
+    "url": "https://protonicnutrition.pk/products/original-peanut-butter-500g-by-protonic-nutrition/",
+    "scraped_at": "2025-12-23T23:32:07.176967",
+    "name": "Original Peanut Butter 500g By Protonic Nutrition",
+    "price": {
+      "raw": "₨20,000 Original price was: ₨20,000.₨14,000Current price is: ₨14,000.",
+      "currency": "PKR",
+      "original_price": 20000.0,
+      "current_price": 20000.0
+    },
+    "description": "",
+    "images": [
+      "https://protonicnutrition.pk/wp-content/uploads/2019/01/PicsArt_06-27-02.29.18-scaled-1.jpg",
+      "https://protonicnutrition.pk/wp-content/uploads/2020/06/IMG-20200618-WA0169.jpg",
+      "https://protonicnutrition.pk/wp-content/uploads/2019/01/PicsArt_06-27-02.29.18-scaled-1-148x83.jpg",
+      "https://protonicnutrition.pk/wp-content/uploads/2020/06/IMG-20200618-WA0169-148x102.jpg"
+    ],
+    "sku": null,
+    "categories_on_page": [],
+    "in_stock": true,
+    "category": "protonic_supplements"
+  }
+]
