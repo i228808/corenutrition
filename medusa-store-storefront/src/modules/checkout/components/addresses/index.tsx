@@ -93,10 +93,10 @@ const Addresses = ({
         <div>
           <div className="text-small-regular">
             {cart && cart.shipping_address ? (
-              <div className="flex items-start gap-x-8">
-                <div className="flex items-start gap-x-1 w-full">
+              <div className="flex flex-col md:flex-row items-start gap-6 md:gap-x-8">
+                <div className="flex flex-col md:flex-row items-start gap-6 md:gap-x-1 w-full">
                   <div
-                    className="flex flex-col w-1/3"
+                    className="w-full md:w-1/3"
                     data-testid="shipping-address-summary"
                   >
                     <Text className="txt-medium-plus text-white mb-1 font-display uppercase tracking-wide">
@@ -120,7 +120,7 @@ const Addresses = ({
                   </div>
 
                   <div
-                    className="flex flex-col w-1/3 "
+                    className="w-full md:w-1/3"
                     data-testid="shipping-contact-summary"
                   >
                     <Text className="txt-medium-plus text-white mb-1 font-display uppercase tracking-wide">
@@ -135,7 +135,7 @@ const Addresses = ({
                   </div>
 
                   <div
-                    className="flex flex-col w-1/3"
+                    className="w-full md:w-1/3"
                     data-testid="billing-address-summary"
                   >
                     <Text className="txt-medium-plus text-white mb-1 font-display uppercase tracking-wide">

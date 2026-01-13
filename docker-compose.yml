@@ -1,0 +1,56 @@
+version: '3'
+
+services:
+  postgres:
+    image: postgres:14-alpine
+    container_name: medusa-postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: medusa-store
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:alpine
+    container_name: medusa-redis
+    ports:
+      - "6379:6379"
+
+  backend:
+    build:
+      context: ./medusa-store
+      dockerfile: Dockerfile
+    container_name: medusa-backend
+    depends_on:
+      - postgres
+      - redis
+    ports:
+      - "9000:9000"
+    environment:
+      DATABASE_URL: postgres://postgres:password@postgres:5432/medusa-store
+      REDIS_URL: redis://redis:6379
+      JWT_SECRET: supersecret
+      COOKIE_SECRET: supersecret
+      STORE_CORS: http://localhost:8000
+      ADMIN_CORS: http://localhost:7000,http://localhost:7001
+      AUTH_CORS: http://localhost:8000,http://localhost:7000,http://localhost:7001
+      WORKER_MODE: server
+
+  storefront:
+    build:
+      context: ./medusa-store-storefront
+      dockerfile: Dockerfile
+    container_name: medusa-storefront
+    depends_on:
+      - backend
+    ports:
+      - "8000:8000"
+    environment:
+      NEXT_PUBLIC_MEDUSA_BACKEND_URL: http://backend:9000
+      NEXT_PUBLIC_BASE_URL: http://localhost:8000
+
+volumes:
+  postgres-data:

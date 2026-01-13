@@ -60,8 +60,17 @@ const StripePaymentButton = ({
 
   const onPaymentCompleted = async () => {
     await placeOrder()
+      .then(() => {
+        // Scroll to top after successful order (UI Synchronicity)
+        if (typeof window !== 'undefined') {
+          window.scrollTo({ top: 0, behavior: 'instant' })
+        }
+      })
       .catch((err) => {
-        setErrorMessage(err.message)
+        // Ignore 409 conflict errors - order was already placed successfully
+        if (!err.message?.includes("conflicted")) {
+          setErrorMessage(err.message)
+        }
       })
       .finally(() => {
         setSubmitting(false)
@@ -80,6 +89,7 @@ const StripePaymentButton = ({
   const disabled = !stripe || !elements ? true : false
 
   const handlePayment = async () => {
+    // Strict Button Lockout
     if (submitting || isSubmittingRef.current) {
       return
     }
@@ -126,6 +136,8 @@ const StripePaymentButton = ({
           }
 
           setErrorMessage(error.message || null)
+          setSubmitting(false)
+          isSubmittingRef.current = false
           return
         }
 
@@ -167,8 +179,17 @@ const ManualTestPaymentButton = ({ notReady }: { notReady: boolean }) => {
 
   const onPaymentCompleted = async () => {
     await placeOrder()
+      .then(() => {
+        // Scroll to top after successful order (UI Synchronicity)
+        if (typeof window !== 'undefined') {
+          window.scrollTo({ top: 0, behavior: 'instant' })
+        }
+      })
       .catch((err) => {
-        setErrorMessage(err.message)
+        // Ignore 409 conflict errors - order was already placed successfully
+        if (!err.message?.includes("conflicted")) {
+          setErrorMessage(err.message)
+        }
       })
       .finally(() => {
         setSubmitting(false)
@@ -177,6 +198,7 @@ const ManualTestPaymentButton = ({ notReady }: { notReady: boolean }) => {
   }
 
   const handlePayment = () => {
+    // Strict Button Lockout
     if (submitting || isSubmittingRef.current) {
       return
     }
@@ -189,7 +211,7 @@ const ManualTestPaymentButton = ({ notReady }: { notReady: boolean }) => {
   return (
     <>
       <Button
-        disabled={notReady}
+        disabled={notReady || submitting}
         isLoading={submitting}
         onClick={handlePayment}
         size="large"

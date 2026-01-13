@@ -34,12 +34,8 @@ const MobileActions: React.FC<MobileActionsProps> = ({
   show,
   optionsDisabled,
 }) => {
-  const { state, open, close } = useToggleState()
-
-  const price = getProductPrice({
-    product: product,
-    variantId: variant?.id,
-  })
+  // Disable mobile popup - user requested
+  return null
 
   const selectedPrice = useMemo(() => {
     if (!price) {
@@ -126,8 +122,8 @@ const MobileActions: React.FC<MobileActionsProps> = ({
                 {!variant
                   ? "Select variant"
                   : !inStock
-                  ? "Out of stock"
-                  : "Add to cart"}
+                    ? "Out of stock"
+                    : "Add to cart"}
               </Button>
             </div>
           </div>

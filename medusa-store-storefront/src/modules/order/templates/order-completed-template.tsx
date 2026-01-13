@@ -43,17 +43,17 @@ export default async function OrderCompletedTemplate({
             </div>
             <h3 className="text-brand-lime font-display uppercase text-xl mb-4 tracking-wider">Payment Instructions</h3>
             <div className="flex flex-col gap-y-3 text-brand-white text-base-regular">
-              <div className="grid grid-cols-[140px_1fr] gap-x-4 items-baseline">
+              <div className="flex flex-col sm:grid sm:grid-cols-[140px_1fr] gap-x-4 gap-y-1 items-baseline">
                 <span className="text-brand-grey uppercase text-small-regular tracking-wide">Bank Name</span>
                 <span className="font-medium">Bank Alfalah</span>
               </div>
-              <div className="grid grid-cols-[140px_1fr] gap-x-4 items-baseline">
+              <div className="flex flex-col sm:grid sm:grid-cols-[140px_1fr] gap-x-4 gap-y-1 items-baseline">
                 <span className="text-brand-grey uppercase text-small-regular tracking-wide">Account Title</span>
                 <span className="font-medium">Ibrahim Ahmad</span>
               </div>
-              <div className="grid grid-cols-[140px_1fr] gap-x-4 items-baseline">
+              <div className="flex flex-col sm:grid sm:grid-cols-[140px_1fr] gap-x-4 gap-y-1 items-baseline">
                 <span className="text-brand-grey uppercase text-small-regular tracking-wide">Account Number</span>
-                <span className="font-mono text-lg tracking-wider text-brand-lime">55845002591858</span>
+                <span className="font-mono text-lg tracking-wider text-brand-lime break-all">55845002591858</span>
               </div>
 
               <div className="mt-6 pt-6 border-t border-brand-grey/20">

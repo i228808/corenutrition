@@ -231,7 +231,7 @@ const Payment = ({
                   <Text>
                     {isStripeLike(selectedPaymentMethod) && cardBrand
                       ? cardBrand
-                      : "Another step will appear"}
+                      : paymentInfoMap[selectedPaymentMethod]?.title || "Ready"}
                   </Text>
                 </div>
               </div>

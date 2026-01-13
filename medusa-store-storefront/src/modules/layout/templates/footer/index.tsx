@@ -33,52 +33,50 @@ export default async function Footer() {
                   className="grid grid-cols-1 gap-2"
                   data-testid="footer-categories"
                 >
-                  {productCategories?.slice(0, 6).map((c) => {
-                    if (c.parent_category) {
-                      return
-                    }
+                  {productCategories
+                    ?.filter((c) => !c.parent_category)
+                    .map((c) => {
+                      const children =
+                        c.category_children?.map((child) => ({
+                          name: child.name,
+                          handle: child.handle,
+                          id: child.id,
+                        })) || null
 
-                    const children =
-                      c.category_children?.map((child) => ({
-                        name: child.name,
-                        handle: child.handle,
-                        id: child.id,
-                      })) || null
-
-                    return (
-                      <li
-                        className="flex flex-col gap-2"
-                        key={c.id}
-                      >
-                        <LocalizedClientLink
-                          className={clx(
-                            "hover:text-brand-lime transition-colors",
-                            children && "txt-small-plus"
-                          )}
-                          href={`/categories/${c.handle}`}
-                          data-testid="category-link"
+                      return (
+                        <li
+                          className="flex flex-col gap-2"
+                          key={c.id}
                         >
-                          {c.name}
-                        </LocalizedClientLink>
-                        {children && (
-                          <ul className="grid grid-cols-1 ml-3 gap-2">
-                            {children &&
-                              children.map((child) => (
-                                <li key={child.id}>
-                                  <LocalizedClientLink
-                                    className="hover:text-brand-lime transition-colors"
-                                    href={`/categories/${child.handle}`}
-                                    data-testid="category-link"
-                                  >
-                                    {child.name}
-                                  </LocalizedClientLink>
-                                </li>
-                              ))}
-                          </ul>
-                        )}
-                      </li>
-                    )
-                  })}
+                          <LocalizedClientLink
+                            className={clx(
+                              "hover:text-brand-lime transition-colors",
+                              children && "txt-small-plus"
+                            )}
+                            href={`/categories/${c.handle}`}
+                            data-testid="category-link"
+                          >
+                            {c.name}
+                          </LocalizedClientLink>
+                          {children && (
+                            <ul className="grid grid-cols-1 ml-3 gap-2">
+                              {children &&
+                                children.map((child) => (
+                                  <li key={child.id}>
+                                    <LocalizedClientLink
+                                      className="hover:text-brand-lime transition-colors"
+                                      href={`/categories/${child.handle}`}
+                                      data-testid="category-link"
+                                    >
+                                      {child.name}
+                                    </LocalizedClientLink>
+                                  </li>
+                                ))}
+                            </ul>
+                          )}
+                        </li>
+                      )
+                    })}
                 </ul>
               </div>
             )}

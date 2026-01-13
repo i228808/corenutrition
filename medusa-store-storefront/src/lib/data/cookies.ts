@@ -87,3 +87,32 @@ export const removeCartId = async () => {
     maxAge: -1,
   })
 }
+
+// Store last successful order info for 409 recovery
+export const setLastOrderInfo = async (orderId: string, countryCode: string) => {
+  const cookies = await nextCookies()
+  cookies.set("_medusa_last_order", JSON.stringify({ orderId, countryCode }), {
+    maxAge: 60 * 5, // 5 minutes - just for recovery
+    httpOnly: true,
+    sameSite: "strict",
+    secure: process.env.NODE_ENV === "production",
+  })
+}
+
+export const getLastOrderInfo = async (): Promise<{ orderId: string, countryCode: string } | null> => {
+  try {
+    const cookies = await nextCookies()
+    const value = cookies.get("_medusa_last_order")?.value
+    if (!value) return null
+    return JSON.parse(value)
+  } catch {
+    return null
+  }
+}
+
+export const removeLastOrderInfo = async () => {
+  const cookies = await nextCookies()
+  cookies.set("_medusa_last_order", "", {
+    maxAge: -1,
+  })
+}

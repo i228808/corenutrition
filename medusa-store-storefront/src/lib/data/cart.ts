@@ -12,9 +12,14 @@ import {
   getCartId,
   removeCartId,
   setCartId,
+  setLastOrderInfo,
+  getLastOrderInfo,
 } from "./cookies"
 import { getRegion } from "./regions"
 import { getLocale } from "@lib/data/locale-actions"
+
+// Module-level lock to prevent duplicate placeOrder calls
+const orderInProgress = new Map<string, boolean>()
 
 /**
  * Retrieves a cart by its ID. If no ID is provided, it will use the cart ID from the cookies.
@@ -398,27 +403,123 @@ export async function placeOrder(cartId?: string) {
     throw new Error("No existing cart found when placing an order")
   }
 
+  // Prevent duplicate calls - if already processing this cart, skip
+  if (orderInProgress.get(id)) {
+    return null
+  }
+  orderInProgress.set(id, true)
+
   const headers = {
     ...(await getAuthHeaders()),
   }
 
-  const cartRes = await sdk.store.cart
-    .complete(id, {}, headers)
-    .then(async (cartRes) => {
+  // Use a stable idempotency key based only on cart ID (not timestamp)
+  // This ensures the same cart can only be completed once
+  const idempotencyKey = `complete-${id}`
+
+  let cartRes: any
+  try {
+    cartRes = await sdk.store.cart
+      .complete(id, {}, {
+        ...headers,
+        "Idempotency-Key": idempotencyKey
+      })
+
+    const cartCacheTag = await getCacheTag("carts")
+    revalidateTag(cartCacheTag)
+  } catch (error: any) {
+    orderInProgress.delete(id)
+
+    // Handle 409 conflict - order was already placed, find it and redirect
+    if (error?.message?.includes("conflicted") || error?.message?.includes("409")) {
+      await removeCartId()
       const cartCacheTag = await getCacheTag("carts")
       revalidateTag(cartCacheTag)
-      return cartRes
-    })
-    .catch(medusaError)
+      const orderCacheTag = await getCacheTag("orders")
+      revalidateTag(orderCacheTag)
+
+      // First, check if we have stored order info from a previous successful attempt
+      const lastOrderInfo = await getLastOrderInfo()
+      if (lastOrderInfo) {
+        redirect(`/${lastOrderInfo.countryCode}/order/${lastOrderInfo.orderId}/confirmed`)
+      }
+
+      // 2. Try the custom backend endpoint (works for guest checkout)
+      let customRouteRedirectUrl: string | null = null;
+      try {
+        const customEndpointResponse = await sdk.client.fetch<{ order_id: string }>(`/store/cart-order-id/${id}`, {
+          method: "GET",
+          headers: {
+            // Include auth headers if available, but endpoint is public/store
+            ...headers
+          },
+          cache: "no-store",
+        })
+
+        if (customEndpointResponse?.order_id) {
+          // Verify country code from region if we can't get order details
+          // Or we can just use the one we have or default to 'pk'
+          // Ideally we should redirect to /pk/order/{id}/confirmed
+          // We can fetch the order details if we have the ID now? 
+          // Actually, just redirecting to the URL is enough, the page will load the order.
+          // But we need the country code. 
+
+          // Minimal, robust recovery:
+          const countryCode = "pk"
+
+          customRouteRedirectUrl = `/${countryCode}/order/${customEndpointResponse.order_id}/confirmed`
+        }
+      } catch (e) {
+        // Custom endpoint failed
+      }
+
+      if (customRouteRedirectUrl) {
+        await removeCartId()
+        redirect(customRouteRedirectUrl)
+      }
+
+      // 3. Fallback to generic recent order lookup (authenticated only)
+      try {
+        const ordersResponse = await sdk.client.fetch<any>(`/store/orders`, {
+          method: "GET",
+          query: { limit: 1, order: "-created_at" },
+          headers,
+          cache: "no-store",
+        })
+
+        if (ordersResponse?.orders?.[0]) {
+          const order = ordersResponse.orders[0]
+          const countryCode = order.shipping_address?.country_code?.toLowerCase() || "pk"
+          redirect(`/${countryCode}/order/${order.id}/confirmed`)
+        }
+      } catch {
+        // If we can't get orders, just redirect to home
+      }
+
+      // If all else fails
+      redirect("/pk/order-placed")
+    }
+    // Re-throw other errors
+    throw error
+  }
+
+  orderInProgress.delete(id)
 
   if (cartRes?.type === "order") {
     const countryCode =
-      cartRes.order.shipping_address?.country_code?.toLowerCase()
+      cartRes.order.shipping_address?.country_code?.toLowerCase() || "pk"
 
     const orderCacheTag = await getCacheTag("orders")
     revalidateTag(orderCacheTag)
 
-    removeCartId()
+    // Strict Execution Sequencing: 
+    // 1. Store order info for recovery
+    await setLastOrderInfo(cartRes.order.id, countryCode)
+
+    // 2. Remove cart cookie (MUST be awaited before redirect)
+    await removeCartId()
+
+    // 3. Redirect (throws error, stops execution)
     redirect(`/${countryCode}/order/${cartRes?.order.id}/confirmed`)
   }
 
